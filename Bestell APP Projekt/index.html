@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets.css" />
+    <link rel="stylesheet" href="reponsive.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Gravitas+One&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon" />
+    <title>Bestell APP</title>
+  </head>
+
+  <body onload="renderall()">
+    <div class="container">
+
+      <header class="app-header">
+        <div class="headercontent">
+          <div class="logo">
+            <img src="./img/bestelllogo.png" alt="Logo" />
+          </div>
+          <div class="menu-icon">
+            <img src="./img/menu.png" alt="Menü Icon" />
+          </div>
+        </div>
+      </header>
+
+
+      <section class="main">
+        <img class="main-food" src="./img/backgroundlogo.png" alt="Food" />
+
+        <div class="main-content">
+          <img class="main-logo" src="./img/logo.png" alt="Logo" />
+          <div class="main-title">
+            <h1>
+              <span class="burger">Burger</span><span class="house">House</span>
+            </h1>
+            <p>
+              The best of Burgers, Pizza, and Greens, all in one great place.
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+      <div class="layout">
+        <div class="content-area">
+
+          <section class="menu1">
+            <img class="burger" src="./img/Burger.png" alt="Burger" />
+            <h2>Burger & Sandwiches</h2>
+          </section>
+          <section id="burger-section"></section>
+
+
+          <section class="menu1">
+            <img class="pizza" src="./img/Pizza.png" alt="Pizza" />
+            <h2>Pizza (30cm)</h2>
+          </section>
+          <section id="pizza-section"></section>
+
+
+          <section class="menu1">
+            <img class="salad" src="./img/Salat.png" alt="Salat" />
+            <h2>Salad</h2>
+          </section>
+          <section id="salad-section"></section>
+        </div>
+
+
+        <aside id="cart-section">
+          <h2 class="cart-title">Your basket</h2>
+
+          <div id="cart-content"></div>
+
+          <div id="cart-summary"></div>
+        </aside>
+      </div>
+
+
+      <div id="order-popup" class="popup-overlay">
+        <div class="popup-box">
+          <span class="popup-close">&times;</span>
+
+          <h2 class="popup-title">Confirmation</h2>
+
+          <img
+            src="./img/orderconfirmed.png"
+            class="popup-image"
+            alt="Delivery"
+          />
+
+          <h3 class="popup-main">Order confirmed!</h3>
+          <p class="popup-sub">Your food is on the way!</p>
+        </div>
+      </div>
+
+
+      <footer>
+        <div class="mainfooter">
+          <p>© 2025 BurgerHouse Imprint Cookie Preference</p>
+        </div>
+      </footer>
+    </div>
+
+
+    <div id="mobile-nav">
+      <div class="nav-item">
+        <img src="./img/home.png" alt="Home" />
+      </div>
+      <div class="nav-item">
+        <img src="./img/person.png" alt="User" />
+      </div>
+      <div class="nav-item">
+        <img src="./img/takeout.png" alt="Clothes" />
+      </div>
+      <div class="nav-item" id="mobile-cart-btn">
+        <img src="./img/cart.png" alt="Cart" />
+      </div>
+    </div>
+    <div id="mobile-cart-panel"></div>
+
+
+    <script src="foods.js"></script>
+    <script src="template.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
